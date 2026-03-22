@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Local editor/workspace
+.vscode/
+
+# OS / temp
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Large model assets / checkpoints
+*.pt
+*.ckpt
+*.bin
+*.safetensors
+
+# Generated project artifacts (keep local, do not commit)
+data/
+outputs/
+results/
+results_60_28/
+
+# Hugging Face / Torch caches (if created inside repo)
+.cache/
